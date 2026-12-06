@@ -2,7 +2,7 @@
 
 A Streamlit web app that gives personalised retirement planning advice. Users upload their spending data, ask a question by text or voice, and a Qwen LLM analyses their habits and returns a retirement plan with follow-up questions.
 
-Alibaba Cloud AI Hackathon team project ([original repo](https://github.com/yeexiong17/DeepLing_AlibabaCloudAIHackathon)).
+Alibaba Cloud AI Hackathon team project ([original repo](https://github.com/yeexiong17/DeepLing_AlibabaCloudAIHackathon)). 🏆 Top 13 Finalist.
 
 **Tech stack:** Python, Streamlit, Qwen-plus (Alibaba Cloud DashScope), Alibaba Cloud Speech Recognition, pandas, pydub
 
